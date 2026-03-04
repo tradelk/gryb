@@ -1,0 +1,9 @@
+{
+  "name": "gryb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Определение гриба по фото через Gemini API",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0"
+  }
+}
